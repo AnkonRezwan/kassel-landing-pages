@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bubble Soccer Kassel — Geburtstagsspaß, Bubble Soccer & Teamevents</title>
+<meta name="description" content="Unvergesslicher Geburtstagsspaß, Bubble Soccer & Teamevents in der Talentschmiede Kassel. Pakete für bis zu 12 Kinder in der Soccer Arena.">
+<link rel="icon" href="assets/img/logo-dark.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,600;1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0c0c0e;--dark2:#17171a;--white:#fff;--gray:#e9e7e1;--gray2:#f3f1ec;--ink:#141416;--mut:#5d5d58;--mutd:#a6a6a1;--line:rgba(20,20,22,.12);--lined:rgba(255,255,255,.16);--red:#d92431;--r:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--ink);font-family:"Barlow",system-ui,sans-serif;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+.wrap{max-width:1368px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;line-height:.98}
+.label{font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:13px;color:var(--mut);margin-bottom:14px}
+.label::before{content:"";display:inline-block;width:9px;height:9px;background:var(--red);margin-right:10px;vertical-align:1px}
+.on-dark .label{color:var(--mutd)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:15px 30px;font-size:16px;border:0;border-radius:10px;cursor:pointer;font-family:"Barlow"}
+.btn:hover{filter:brightness(1.12)}
+.btn.dark{background:var(--ink)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{border-color:#fff;filter:none;background:rgba(255,255,255,.08)}
+header{position:sticky;top:0;z-index:50;background:var(--black);border-bottom:1px solid var(--lined)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:10px 0;gap:20px}
+.nav .side{display:flex;gap:28px;align-items:center}
+.nav .side.right{justify-content:flex-end}
+.nav a.lnk{color:#e8e5df;text-decoration:none;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.05em}
+.nav a.lnk:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.crest{height:60px;width:auto}
+.hero{position:relative;min-height:94vh;display:flex;flex-direction:column;overflow:hidden;background:var(--black)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,14,.66) 0%,rgba(12,12,14,.58) 45%,rgba(12,12,14,.92) 100%)}
+.hero .inner{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 0 40px}
+.hero .label{color:#d8d5cf}
+.hero h1{color:#fff;font-size:clamp(58px,10vw,148px);font-weight:800;font-style:italic}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:2px #fff;display:block}
+.hero p.lead{color:#e3ded6;max-width:64ch;margin:26px auto 34px;font-size:19px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.facts{position:relative;border-top:1px solid var(--lined)}
+.facts .row{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts .cell{padding:22px 26px;border-right:1px solid var(--lined)}
+.facts .cell:last-child{border-right:0}
+.facts b{font-family:"Barlow Condensed";font-size:40px;font-weight:700;color:#fff;display:block;line-height:1}
+.facts span{color:var(--mutd);text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:600}
+section{padding:126px 0}
+.sec-head{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:end;margin-bottom:64px}
+.sec-head h2{font-size:clamp(44px,6vw,80px);font-weight:700;font-style:italic;color:var(--ink)}
+.sec-head .side p{color:var(--mut);font-size:18px}
+h2.big{font-size:clamp(44px,6vw,80px);font-weight:700;font-style:italic}
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.collage{position:relative;padding-bottom:74px}
+.collage .main{width:88%;height:540px;object-fit:cover;border-radius:20px}
+.collage .small{position:absolute;right:0;bottom:0;width:52%;height:260px;object-fit:cover;object-position:50% 50%;border-radius:20px;border:8px solid #fff}
+.badge{position:absolute;top:-26px;left:-14px;width:132px;height:132px;border-radius:50%;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px}
+.badge b{font-family:"Barlow Condensed";font-size:34px;line-height:1}
+.badge span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mutd);font-weight:700}
+.light p{color:#3d3d39;margin-bottom:18px;font-size:18px}
+.light p strong{color:var(--ink)}
+.visit-card{background:#fff;border-radius:20px;display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden}
+.visit-card .v-txt{padding:48px}
+.visit-card address{font-style:normal;font-size:21px;line-height:1.55;margin-bottom:20px}
+.v-rows{border-top:1px solid var(--line);margin-top:26px}
+.v-row{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line)}
+.v-row b{text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+.v-row span{color:var(--mut)}
+.visit-card img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.pakete{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.paket{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.paket .p-img{height:300px;overflow:hidden}
+.paket .p-img img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.paket .p-txt{padding:32px 34px 36px}
+.paket .p-num{color:var(--mut);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:12px}
+.paket h3{font-size:40px;font-weight:700;font-style:italic;margin:8px 0 6px}
+.paket .price{font-family:"Barlow Condensed";font-size:38px;font-weight:700}
+.paket .price small{color:var(--mut);font-size:17px;font-family:"Barlow";font-weight:600}
+.paket p{color:#3d3d39;margin:14px 0;font-size:16px}
+.note{background:var(--ink);color:#e8e5df;border-radius:var(--r);padding:28px 34px;margin-top:24px}
+.note strong{color:#fff;text-transform:uppercase;letter-spacing:.06em}
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.split.flip{grid-template-columns:1.05fr .95fr}
+.split img{width:100%;height:540px;object-fit:cover;border-radius:20px}
+.split p{color:#d9d5ce;margin-bottom:18px;font-size:18px}
+.split p strong{color:#fff}
+.split.lighttx p{color:#3d3d39}
+.split.lighttx .label{color:var(--mut)}
+.split.lighttx p strong{color:var(--ink)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review{background:var(--gray2);border-radius:var(--r);padding:32px}
+.review .stars{color:var(--ink);letter-spacing:.22em;font-size:14px;margin-bottom:14px}
+.review p{color:#3d3d39;font-size:16px}
+.review .who{margin-top:18px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:13px}
+.review .who span{color:var(--mut);font-weight:600}
+.formwrap{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.formwrap img{width:100%;height:580px;object-fit:cover;border-radius:20px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+label{font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12.5px;color:var(--mutd)}
+input,select,textarea{background:var(--dark2);border:1px solid var(--lined);color:#fff;padding:15px 16px;font:inherit;font-size:16px;width:100%;border-radius:10px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--red)}
+form .btn{width:auto;align-self:flex-start}
+.cta-band{background:var(--red);padding:88px 0}
+.cta-band .row{display:flex;gap:40px;align-items:center;flex-wrap:wrap}
+.cta-band h2{color:#fff;font-size:clamp(46px,7vw,96px);font-weight:800;font-style:italic;flex:1;min-width:280px}
+.cta-band p{color:rgba(255,255,255,.92);max-width:52ch;margin-top:14px;font-size:18px}
+.cta-band .btn{background:var(--ink)}
+footer{background:var(--black);padding:70px 0 34px}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:48px;padding-bottom:46px;border-bottom:1px solid var(--lined)}
+footer h4{font-family:"Barlow Condensed";font-size:21px;text-transform:uppercase;margin-bottom:16px;color:#fff}
+footer p,footer a{color:var(--mutd);text-decoration:none;line-height:1.7}
+footer a:hover{color:#fff}
+.foot ul{list-style:none;display:grid;gap:10px}
+.legal{display:flex;justify-content:space-between;gap:20px;padding-top:24px;color:var(--mutd);font-size:14px;flex-wrap:wrap}
+.foot .crest{height:92px;width:auto;margin-bottom:18px}
+@media(max-width:1000px){.sec-head,.about,.visit-card,.split,.split.flip,.formwrap{grid-template-columns:1fr}.pakete{grid-template-columns:1fr}.reviews{grid-template-columns:repeat(2,1fr)}.facts .row{grid-template-columns:repeat(2,1fr)}.facts .cell:nth-child(2){border-right:0}.foot{grid-template-columns:1fr}.nav .side a.lnk{display:none}.collage .main{height:420px}.split img,.formwrap img{height:380px}}
+@media(max-width:640px){.reviews{grid-template-columns:1fr}form{grid-template-columns:1fr}section{padding:78px 0}.hero h1{font-size:60px}.badge{width:108px;height:108px}}
+
+
+
+/* review carousel */
+.revsec{background:var(--black);color:#fff}
+.revsec .sec-head h2{color:#fff}
+.revsec .sec-head .side p{color:var(--mutd)}
+.carousel{display:grid;grid-template-columns:.82fr 1.18fr;gap:60px;align-items:center}
+.rev-photo{position:relative}
+.rev-photo img{width:100%;height:560px;object-fit:cover;border-radius:20px;transition:opacity .35s ease}
+.rev-photo img.fading{opacity:.25}
+.rev-body{min-height:430px;display:flex;flex-direction:column}
+.rev-body .stars{color:#fff;letter-spacing:.3em;font-size:17px;margin-bottom:20px}
+.rev-body blockquote{font-family:"Barlow Condensed";font-size:clamp(26px,2.9vw,38px);font-weight:600;font-style:italic;text-transform:uppercase;line-height:1.12;color:#fff}
+.rev-body .who{margin-top:22px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:15px}
+.rev-body .who span{color:var(--mutd);font-weight:600}
+.rev-bottom{display:flex;align-items:center;gap:26px;margin-top:42px}
+.rev-bars{display:flex;gap:8px;flex:1}
+.rev-bars button{flex:1;height:5px;border:0;border-radius:3px;background:rgba(255,255,255,.25);cursor:pointer;padding:0}
+.rev-bars button.on{background:#fff}
+.rev-nav{display:flex;gap:10px}
+.rev-nav button{width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.rev-nav button:hover{background:var(--red);border-color:var(--red)}
+@media(max-width:1000px){.carousel{grid-template-columns:1fr}.rev-photo img{height:400px}.rev-body{min-height:0}}
+
+.check{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--mutd);text-transform:none;letter-spacing:0;font-weight:500}
+.check input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--red)}
+.check a{color:#fff}
+.paket{display:flex;flex-direction:column}
+.paket .p-txt{flex:1;display:flex;flex-direction:column}
+.paket .p-txt .btn{margin-top:auto;align-self:flex-start}
+.sec-head>*{min-width:0}
+@media(max-width:640px){.v-row{flex-direction:column;gap:2px}.v-row span{text-align:left}}
+html{overflow-x:hidden}
+@media(max-width:640px){.legal{flex-direction:column;gap:8px}}
+.cta-band .row{flex-direction:column;align-items:flex-start}
+.sec-head{align-items:center}
+
+@media(max-width:1000px){
+  .sec-head{margin-bottom:34px;gap:18px}
+  .sec-head .side p{margin-top:0}
+  .about,.split,.split2,.split-dark,.formwrap,.faq-wrap,.prog-wrap,.visit-card{row-gap:36px}
+  .sysgrid{margin-top:36px}
+}
+@media(max-width:640px){.sec-head h2,h2.big{font-size:clamp(34px,9.5vw,44px)}}
+
+@media(max-width:1000px){
+  .nav{grid-template-columns:auto 1fr}
+  .nav .side:first-child{display:none}
+  .nav>a{justify-self:start}
+}
+@media(max-width:1000px){.nav{padding:15px}}
+
+/* reviews on gray */
+.revsec{background:var(--gray);color:var(--ink)}
+.revsec .sec-head h2{color:var(--ink)}
+.revsec .sec-head .side p{color:var(--mut)}
+.rev-body .stars{color:var(--ink)}
+.rev-body blockquote{color:var(--ink)}
+.rev-body .who span{color:var(--mut)}
+.rev-bars button{background:#c4c0b8}
+.rev-bars button.on{background:var(--ink)}
+.rev-nav button{border-color:rgba(20,20,22,.35);color:var(--ink)}
+.rev-nav button:hover{background:var(--red);border-color:var(--red);color:#fff}
+.rev-play{color:var(--mut)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="side"><a class="lnk" href="#besonders">Was wir tun</a><a class="lnk" href="#bewertungen">Bewertungen</a><a class="lnk" href="#besonders">Wer wir sind</a></div>
+    <a href="#top" aria-label="Bubble Soccer Kassel"><img class="crest" src="assets/img/crest.png" alt="Talentschmiede Kassel Logo"></a>
+    <div class="side right"><a class="lnk" href="#pakete">Preisliste</a><a class="lnk" href="#teamevent">Teamevent</a><a class="btn" href="#anfrage">Game On</a></div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <img class="bg" src="assets/img/hero.jpg" alt="Bubble-Bälle auf dem Kunstrasen der Soccer Arena im Gegenlicht">
+    <div class="shade"></div>
+    <div class="inner wrap">
+      <p class="label">Talentschmiede Kassel — Soccer Arena</p>
+      <h1>Game On. <span class="outline">Bubble Soccer</span></h1>
+      <p class="lead">Unvergesslicher Geburtstagsspaß, Bubble Soccer &amp; Teamevents in der Talentschmiede Kassel. Bereit für den ultimativen Spaß in unserer einzigartigen Soccer Arena? Tauche ein in eine spannende Mischung aus Sport und Unterhaltung mit Bubble Soccer in der TALENTSCHMIEDE KASSEL. Perfekt für Geburtstage, Vereine, Schulklassen oder Firmenteams – wir kümmern uns um alles, damit du dich ganz auf den Spaß konzentrieren kannst!</p>
+      <div class="cta">
+        <a class="btn" href="#anfrage">Jetzt Anfragen</a>
+        <a class="btn ghost" href="#pakete">Pakete &amp; Preise</a>
+      </div>
+    </div>
+    <div class="facts"><div class="wrap row" style="padding-top:0;padding-bottom:0">
+      <div class="cell"><b>Bis 12 Kinder</b><span>Pro Veranstaltung</span></div>
+      <div class="cell"><b>Max. 8</b><span>Gleichzeitig in den Bubbles</span></div>
+      <div class="cell"><b>7–70 Jahre</b><span>Egal, ob 7 oder 70</span></div>
+      <div class="cell"><b>Ab 160 €</b><span>Pakete, zzgl. Raummiete</span></div>
+    </div></div>
+  </section>
+
+  <section id="besonders" style="background:#fff">
+    <div class="wrap about">
+      <div class="collage">
+        <span class="badge"><b>12</b><span>Kinder max.</span></span>
+        <img class="main" src="assets/img/collage07.jpg" alt="Die Halle der Talentschmiede Kassel mit Bande und Kunstrasen">
+        <img class="small" src="assets/img/detail-1.jpg" alt="Kind in einem Bubble-Ball">
+      </div>
+      <div class="light">
+        <p class="label">Was wir tun</p>
+        <h2 class="big">Was macht unsere Veranstaltungen so besonders?</h2>
+        <p style="margin-top:22px">In der TALENTSCHMIEDE KASSEL verwandeln wir gewöhnliche Geburtstage und Team-Events in energiegeladene Sportabenteuer!</p>
+        <p>Ob Bubble Soccer, Geburtstagsfeiern oder Team-Events! Unsere außergewöhnliche Arena bietet pure Spannung, jede Menge Highlights und macht richtig viel Spaß in einer sicheren, beaufsichtigten Umgebung.</p>
+        <p>Jede Veranstaltung wird von unserem erfahrenen Team geleitet, die dafür sorgen, dass alle sicher spielen und eine unvergessliche Zeit erleben – egal, ob sie 7 oder 70 Jahre alt sind!</p>
+        <a class="btn" href="#anfrage" style="margin-top:8px">Jetzt Anfragen</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="besuch" style="background:var(--gray)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Besuch</p><h2>Besuch in der Soccer Arena</h2></div>
+        <div class="side"><p>Indoor-Halle mit Bande und Kunstrasen — dazu der private Geburtstagsraum direkt an der Arena.</p></div>
+      </div>
+      <div class="visit-card">
+        <div class="v-txt">
+          <address>TALENTSCHMIEDE KASSEL E.V.<br>Industriestr. 11d, 34260 Kaufungen<br>(Gelände DEFA PRO24)</address>
+          <p><a href="mailto:info@talentschmiede-kassel.de" style="color:var(--ink);font-weight:700">info@talentschmiede-kassel.de</a><br><a href="tel:+4915203461350" style="color:var(--ink);font-weight:700">+49 152 03461350</a></p>
+          <div class="v-rows">
+            <div class="v-row"><b>Montag bis Freitag</b><span>15:00–19:00 Uhr Kinder-Training</span></div>
+            <div class="v-row"><b>Abends</b><span>19:00–22:00 Uhr Firmen-Events</span></div>
+            <div class="v-row"><b>Wochenende</b><span>10:00–19:00 Uhr Geburtstage &amp; Team-Events</span></div>
+            <div class="v-row"><b>Schuhe</b><span>Nur Hallen- oder Kunstrasenschuhe</span></div>
+          </div>
+        </div>
+        <img src="assets/img/visit-party.jpg" alt="Kinder am Geburtstagstisch im Partyraum">
+      </div>
+    </div>
+  </section>
+
+  <section id="pakete" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Preisliste</p><h2>Wähle dein perfektes Veranstaltungspaket</h2></div>
+        <div class="side"><p>Ob du eine lustige Geburtstagsfeier, ein energiegeladenes Bubble-Soccer-Spiel oder ein Team-Event mit Fußball planst – in unserer außergewöhnlichen Arena schlägt jedes Fussballherz höher, denn bei uns werden EVENTS so richtig zelebriert und gefeiert. Wir haben für JEDEN das richtige Angebot!</p></div>
+      </div>
+      <div class="pakete">
+        <article class="paket">
+          <div class="p-img"><img src="assets/img/paket-1.jpg" alt="Kinder in Bubble-Bällen auf dem Feld"></div>
+          <div class="p-txt">
+            <span class="p-num">Paket 1</span>
+            <h3>Fußballarena Pur</h3>
+            <p class="price">160 € <small>+ 20 € Raummiete</small></p>
+            <p>2 Stunden Fußballarena + 1 Stunde Nutzung des privaten Geburtstagsraums (maximal 12 Kinder. Jedes weitere Kind kostet zusätzlich 15,00€).</p>
+            <p>Der Zutritt zum Feld ist ausschließlich mit Hallen- oder Kunstrasenschuhen gestattet!</p>
+            <p><strong>Preis: 160,00 € + 20 € Raummiete für den privaten Geburtstagsraum</strong></p>
+            <a class="btn" href="#anfrage">Jetzt Anfragen</a>
+          </div>
+        </article>
+        <article class="paket">
+          <div class="p-img"><img src="assets/img/detail-1.jpg" alt="Kind in einem Bubble-Ball auf dem Feld" style="object-position:50% 50%"></div>
+          <div class="p-txt">
+            <span class="p-num">Paket 2</span>
+            <h3>Bubble + Fußball</h3>
+            <p class="price">280 € <small>+ 20 € Raummiete</small></p>
+            <p>1 Stunde Bubble Soccer + 1 Stunde Fußballarena + 1 Stunde Nutzung des privaten Geburtstagsraums. Das Bubble-Soccer-Angebot gilt für maximal 10 Kinder. Jedes weitere Kind kostet zusätzlich 20,00 €. Beim Bubble Soccer dürfen maximal 8 Kinder gleichzeitig auf dem Feld sein.</p>
+            <p>Der Zutritt zum Feld ist ausschließlich mit Hallen- oder Kunstrasenschuhen gestattet!</p>
+            <p><strong>Preis: 280,00 € + 20 € Raummiete für den privaten Geburtstagsraum</strong></p>
+            <a class="btn" href="#anfrage">Jetzt Anfragen</a>
+          </div>
+        </article>
+        <article class="paket">
+          <div class="p-img"><img src="assets/img/kapitel-1.jpg" alt="Reihe von Bubble-Bällen auf dem Kunstrasen"></div>
+          <div class="p-txt">
+            <span class="p-num">Paket 3</span>
+            <h3>Bubble Soccer Pur</h3>
+            <p class="price">200 € <small>+ 20 € Raummiete</small></p>
+            <p>1 Stunde Bubble Soccer + 1 Stunde Nutzung des privaten Geburtstagsraums. Das Bubble-Soccer-Angebot gilt für maximal 10 Kinder. Jedes weitere Kind kostet zusätzlich 20,00 €. Beim Bubble Soccer dürfen maximal 8 Kinder gleichzeitig auf dem Feld sein.</p>
+            <p>Der Zutritt zum Feld ist ausschließlich mit Hallen- oder Kunstrasenschuhen gestattet!</p>
+            <p><strong>Preis: 200,00 € + 20 € Raummiete für den privaten Geburtstagsraum</strong></p>
+            <a class="btn" href="#anfrage">Jetzt Anfragen</a>
+          </div>
+        </article>
+        <article class="paket">
+          <div class="p-img"><img src="assets/img/anfrage.jpg" alt="Kinder zeigen nach dem Spiel in die Kamera" style="object-position:50% 30%"></div>
+          <div class="p-txt">
+            <span class="p-num">Paket 4</span>
+            <h3>Fußball + Party-Games</h3>
+            <p class="price">160 € <small>+ 20 € Raummiete</small></p>
+            <p>1 Stunde Fußballarena + 1 Std. Party-Games (Cornhole/Minitischtennis/Tic Tac Toe, Bogenschießen) + 1 Stunde Nutzung des privaten Geburtstagsraums. Das Angebot gilt für maximal 12 Kinder. Jedes weitere Kind kostet zusätzlich 15,00 €.</p>
+            <p>Der Zutritt zum Feld ist ausschließlich mit Hallen- oder Kunstrasenschuhen gestattet!</p>
+            <p><strong>Preis: 160,00 € + 20 € Raummiete für den privaten Geburtstagsraum</strong></p>
+            <a class="btn" href="#anfrage">Jetzt Anfragen</a>
+          </div>
+        </article>
+      </div>
+      <div class="note"><strong>Speisen &amp; Getränke:</strong> Speisen und Getränke können gerne mitgebracht werden. Das Essen ist in der Halle nicht gestattet. MUFFINS, Kuchen, Pizza usw. sind JEDOCH im Geburtstagsraum erlaubt!</div>
+    </div>
+  </section>
+
+  <section class="on-dark" style="background:var(--black)" id="gameon">
+    <div class="wrap split">
+      <img src="assets/img/gameon63.jpg" alt="Bubble-Spieler auf dem Feld, gesehen durch das Netz">
+      <div>
+        <p class="label">Game On</p>
+        <h2 class="big" style="color:#fff;margin-bottom:22px">Wo Spaß und Wettbewerb aufeinandertreffen!</h2>
+        <p>Erleben Sie, wie Spaß und Wettkampf bei den Bubble-Soccer-Events der Talentschmiede Kassel aufeinandertreffen – eine energiegeladene Mischung aus Teamwork, Lachen und freundschaftlicher Rivalität, die Menschen auf dem Spielfeld zusammenbringt.</p>
+        <p><strong>Sicherheit geht vor, damit alle Spaß haben</strong></p>
+        <p>Deine Sicherheit hat für uns oberste Priorität. Jede Veranstaltung bei der TALENTSCHMIEDE KASSEL e.V. folgt klaren Sicherheitsregeln, geschultes Personal ist vor Ort, um alle Aktivitäten zu begleiten.</p>
+        <p>Bitte lies vor deiner Veranstaltung unsere Teilnahmebedingungen durch und vergiss nicht das unterschriebene Formular mitzubringen. Kinder ohne unterschriebenes Formular können leider nicht am Bubble Soccer teilnehmen.</p>
+        <p>Formular hier runterladen, sorgfältig lesen, ausdrucken und unterschrieben mitbringen!</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="teamevent" style="background:#fff">
+    <div class="wrap split flip lighttx">
+      <div class="light">
+        <p class="label">Teamevent</p>
+        <h2 class="big">Teamgeist trifft auf Action!</h2>
+        <p style="margin-top:20px">Bauen Sie Vertrauen auf, lachen Sie herzlich und schaffen Sie Erinnerungen, die Ihr Team nie vergessen wird.</p>
+        <p>Ob Geburtstagsfeier, Bubble-Soccer-Spiel oder Firmenevent — wir helfen dir dabei, den perfekten Tag zu organisieren.</p>
+        <a class="btn" href="#anfrage" style="margin-top:8px">Bereit zum Spielen? Jetzt Anfragen</a>
+      </div>
+      <img src="assets/img/kapitel-3.jpg" alt="Kinder stoßen mit den Bubble-Bällen zusammen">
+    </div>
+  </section>
+
+  <section id="bewertungen" class="revsec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Bewertungen</p><h2>Unsere Kunden lieben uns</h2></div>
+        <div class="side"><p>Bei Talentschmiede Kassel ist jede Veranstaltung voller Lachen, Energie und unvergesslicher Erinnerungen. Zwölf Stimmen von Eltern und Kindern — blättere dich durch.</p></div>
+      </div>
+      <div class="carousel" data-carousel tabindex="0" aria-label="Bewertungen Karussell">
+        <figure class="rev-photo">
+          <img src="assets/img/rev-bs-01.jpg" alt="Kind lächelt in einem Bubble-Ball">
+        </figure>
+        <div class="rev-body">
+          <div class="stars">★★★★★</div>
+          <blockquote>Die perfekte Location um einen Kindergeburtstag zu feiern! 3 Std purer Spaß, super Service vom Gastgeber. Ein extra großer Raum für mitgebrachtes Essen und Trinken ist auch vorhanden.</blockquote>
+          <p class="who">Yasin B. <span>Geburtstag</span></p>
+        </div>
+      </div>
+      <div class="rev-bottom">
+        <div class="rev-bars"></div>
+        <div class="rev-nav">
+          <button class="rev-prev" type="button" aria-label="Vorherige Bewertung">←</button>
+          <button class="rev-next" type="button" aria-label="Nächste Bewertung">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="anfrage" class="on-dark" style="background:var(--black)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Kontakt</p><h2 style="color:#fff">Bereit zum Spielen? Planen wir dein Event!</h2></div>
+        <div class="side"><p style="color:var(--mutd)">Ob Geburtstagsfeier, Bubble-Soccer-Spiel oder Firmenevent wir helfen dir dabei, den perfekten Tag zu organisieren! Füll das Formular mit deinem Wunschtermin, der Uhrzeit und der Art des Pakets aus, und wir melden uns mit einer Bestätigung und weiteren Details bei dir.</p></div>
+      </div>
+      <div class="formwrap">
+        <form action="mailto:info@talentschmiede-kassel.de" method="post" enctype="text/plain">
+          <div class="field"><label for="b-vorname">Vorname *</label><input id="b-vorname" name="Vorname" type="text" autocomplete="given-name" required></div>
+          <div class="field"><label for="b-nachname">Nachname *</label><input id="b-nachname" name="Nachname" type="text" autocomplete="family-name" required></div>
+          <div class="field"><label for="b-email">Email *</label><input id="b-email" name="Email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="b-telefon">Telefon *</label><input id="b-telefon" name="Telefon" type="tel" autocomplete="tel" required></div>
+          <div class="field"><label for="b-termin">Wunschtermin *</label><input id="b-termin" name="Wunschtermin" type="text" placeholder="Datum & Uhrzeit" required></div>
+          <div class="field"><label for="b-typ">Veranstaltungstyp *</label>
+            <select id="b-typ" name="Veranstaltungstyp" required>
+              <option value="">Auswählen</option><option>Geburtstag</option><option>Bubble Soccer</option><option>Teamevent</option>
+            </select>
+          </div>
+          <div class="field full"><label for="b-nachricht">Nachricht</label><textarea id="b-nachricht" name="Nachricht" rows="4" placeholder="Paket, Kinderzahl, Wünsche …"></textarea></div>
+          <div class="field full"><label class="check"><input type="checkbox" name="AGB" required> <span>Ich stimme den <a href="https://onecdn.io/media/agbtalentschmiedekasselupdated-1-67d3343a-173f-4f46-8596-cc121b752f1b.html" target="_blank" rel="noopener">Allgemeinen Geschäftsbedingungen</a> zu</span></label></div>
+          <div class="field full"><button class="btn" type="submit">Jetzt einreichen</button></div>
+        </form>
+        <img src="assets/img/schluss.jpg" alt="Kind in einem roten Bubble-Ball schaut zu dir heraus">
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <div class="wrap row">
+      <div>
+        <h2>Game On.</h2>
+        <p>Bereit für den ultimativen Spaß in unserer einzigartigen Soccer Arena? Wir kümmern uns um alles, damit du dich ganz auf den Spaß konzentrieren kannst.</p>
+      </div>
+      <a class="btn" href="#anfrage">Jetzt Anfragen</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img class="crest" src="assets/img/crest.png" alt="Talentschmiede Kassel Logo">
+        <p>Besuchen Sie die Talentschmiede Kassel — Bubble Soccer, Geburtstage und Team-Events in der Indoor-Soccer-Arena.</p>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <p>TALENTSCHMIEDE KASSEL E.V.<br>Industriestr. 11d, 34260 Kaufungen<br>(Gelände DEFA PRO24)</p>
+        <p style="margin-top:12px"><a href="mailto:info@talentschmiede-kassel.de">info@talentschmiede-kassel.de</a><br><a href="tel:+4915203461350">+49 152 03461350</a></p>
+      </div>
+      <div>
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="#besonders">Was wir tun</a></li>
+          <li><a href="#bewertungen">Bewertungen</a></li>
+          <li><a href="#pakete">Preisliste</a></li>
+          <li><a href="#teamevent">Teamevent</a></li>
+          <li><a href="#anfrage">Game On — Kontakt</a></li>
+          <li><a href="https://www.talentschmiede-kassel.de/">Besuchen Sie die Talentschmiede Kassel</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 Bubble Soccer Kassel · Talentschmiede Kassel E.V.</span><span><a href="https://onecdn.io/media/datenschutzerklaerungtalentschmiedekasselupdated-1-0f8e42b5-7818-44ac-96f4-92b789091ede.html" target="_blank" rel="noopener">Datenschutz &amp; Richtlinien</a> · <a href="https://onecdn.io/media/agbtalentschmiedekasselupdated-1-67d3343a-173f-4f46-8596-cc121b752f1b.html" target="_blank" rel="noopener">Allgemeine Geschäftsbedingungen</a> · <a href="https://bubblesoccerkassel.de/impressum" target="_blank" rel="noopener">Impressum</a> · <a href="https://www.instagram.com/bubblesoccerkassel/" target="_blank" rel="noopener">Instagram</a></span></div>
+  </div>
+</footer>
+
+
+
+
+<script>
+(function(){
+  var DATA = [{"img":"assets/img/rev-bs-01.jpg","alt":"Kind lächelt in einem Bubble-Ball","name":"Yasin B.","role":"Geburtstag","q":"Die perfekte Location um einen Kindergeburtstag zu feiern! 3 Std purer Spaß, super Service vom Gastgeber. Ein extra großer Raum für mitgebrachtes Essen und Trinken ist auch vorhanden."},{"img":"assets/img/rev-bs-02.jpg","alt":"Mädchen lächelt in einem rosa Bubble-Ball","name":"Daniel H.","role":"Elternstimme","q":"Eine absolut empfehlenswerte Location! Besonders für Geburtstage mit Bubble Soccer ist sie einfach super geeignet – Spaß und unvergessliche Erlebnisse garantiert!"},{"img":"assets/img/rev-bs-03.jpg","alt":"Kind in rotem Shirt in einem Bubble-Ball","name":"Sarah H.","role":"Geburtstag","q":"Dankeschön für den schönen Kindergeburtstag am Sonntag bei dir. Die Halle ist sehr schön geworden und die Kinder hatten viel Spaß beim Bubble-Fußball."},{"img":"assets/img/rev-bs-04.jpg","alt":"Kind in rotem Shirt zeigt in die Kamera","name":"Sabine","role":"Geburtstag","q":"Es war ein richtig cooler Kindergeburtstag. Tolle Fußball-Location und die Kids hatten mega viel Spaß, sowohl beim BubbleSoccer als auch beim Fußball."},{"img":"assets/img/rev-bs-05.jpg","alt":"Blondes Kind in einem Bubble-Ball","name":"Simone","role":"Geburtstag","q":"Vielen lieben Dank für den tollen Tag. Es hat Mega Spaß gemacht und die Jungs waren alle begeistert, ein rundherum gelungener Tag."},{"img":"assets/img/rev-bs-06.jpg","alt":"Kind macht ein Peace-Zeichen im Bubble-Ball","name":"Cloudy","role":"Geburtstag","q":"Es hat uns sehr sehr gut gefallen. Don hatte viel Spaß und auch seine Geburtstagsgäste waren alle begeistert. Sie würden alle gern mal wiederkommen. Der Mitarbeiter hat wunderbar moderiert und war immer hilfsbereit zur Stelle. Der Sportsgeist ist hier auf jeden Fall spürbar und auch das man hier mit Herz bei der Sache ist. Pizza um die Ecke ist auch empfehlenswert."},{"img":"assets/img/rev-bs-07.jpg","alt":"Mädchen in einem Bubble-Ball","name":"Sebastian","role":"10. Geburtstag","q":"Wir waren zum 10. Geburtstag von unserem Sohn in der Talentschmiede Kassel. Schon beim Einlaufen kam Champions League Stimmung auf! Highlight des Tages war Bubble Soccer."},{"img":"assets/img/rev-bs-08.jpg","alt":"Kind in einem Bubble-Ball","name":"Christian","role":"Geburtstag","q":"Unser Sohn hatte eine super tolle Geburtstagsfeier in der Talentschmiede. Wir waren vom Erstkontakt bis zum Ende der Feier komplett begeistert. Die Anlage ist mega gut ausgerüstet, der Kunstrasen ist ein Traum und die Bubblebälle machen riesen Spaß für Groß & Klein. Wir können die Talentschmiede zu 100% weiterempfehlen."},{"img":"assets/img/rev-bs-09.jpg","alt":"Trainer lächelt in einem Bubble-Ball","name":"TSV Wolfsanger","role":"Geburtstag","q":"Wir hatten heute einen großartigen Tag bei der Talentschmiede! Zum Geburtstag von Jannik gab es Bubble Soccer und Fußball – und die Jungs hatten durchgehend riesigen Spaß. Ein großes Dankeschön an das gesamte Team der Talentschmiede für die fantastische Organisation, die tolle Stimmung und den rundum gelungenen Tag."},{"img":"assets/img/rev-bs-10.jpg","alt":"Kind in einem Bubble-Ball von oben","name":"TSV Wolfsanger / SV Kaufungen D1","role":"Jahresabschluss","q":"Ende November waren wir zum Jahresabschluss mit 16 Kindern unserer D1 in der Talentschmiede. Bubblesoccer und danach Freies Kicken, zum Schluss noch eine kleine Feier im Partyraum. Es war wirklich toll!"},{"img":"assets/img/rev-bs-11.jpg","alt":"Gruppe von Kindern vor dem Tor","name":"KSV Baunatal U11","role":"Weihnachtsfeier","q":"Wir hatten mit unserer D1 Jugend mega tolles Team-Event zur Weihnachtsfeier. Wir verbrachten eine tolle Zeit in der Talentschmiede Kassel, wo unsere Kids beim Bubblesoccer ein ganz neues Erlebnis kennenlernen durften. Sie hatten mega viel Spaß und es wurde sehr viel gelacht! Auch für unsere verletzten Kids wurde was geboten."},{"img":"assets/img/rev-bs-12.jpg","alt":"Gruppe von Kindern jubelt vor dem Tor","name":"Christina","role":"Elternstimme","q":"Champions League Atmosphäre für die Youngsters. Die Kids hatten einen riesen Spaß beim Kicken und ihre Augen strahlten, als sie wie die Profis zur Champions League Hymne einlaufen durften! Wirklich eine tolle Location für Team-Events, Kindergeburtstage und Trainingseinheiten!"}];
+  var section = document.querySelector('.revsec');
+  var root = document.querySelector('[data-carousel]');
+  if(!root || !section) return;
+  var img = root.querySelector('.rev-photo img');
+  var quote = root.querySelector('blockquote');
+  var who = root.querySelector('.who');
+  var bars = document.querySelector('.rev-bars');
+  var prevBtn = document.querySelector('.rev-prev');
+  var nextBtn = document.querySelector('.rev-next');
+  var timer = null, paused = false, i = 0;
+  DATA.forEach(function(r){ var im = new Image(); im.src = r.img; });
+  DATA.forEach(function(r, n){
+    var b = document.createElement('button');
+    b.setAttribute('aria-label', 'Bewertung ' + (n+1) + ' von ' + DATA.length + ' anzeigen');
+    b.addEventListener('click', function(){ go(n); restart(); });
+    bars.appendChild(b);
+  });
+  function pad(n){ return String(n+1).padStart(2,'0'); }
+  function go(n){
+    i = (n + DATA.length) % DATA.length;
+    img.classList.add('fading');
+    setTimeout(function(){
+      img.src = DATA[i].img; img.alt = DATA[i].alt;
+      quote.textContent = DATA[i].q;
+      who.innerHTML = DATA[i].name + ' <span>' + DATA[i].role + '</span>';
+      bars.querySelectorAll('button').forEach(function(b, k){ b.classList.toggle('on', k === i); });
+      img.classList.remove('fading');
+    }, 180);
+  }
+  function stop(){ if(timer){ clearInterval(timer); timer = null; } }
+  function start(){ stop(); if(!paused && !matchMedia('(prefers-reduced-motion: reduce)').matches){ timer = setInterval(function(){ go(i+1); }, 6500); } }
+  function restart(){ start(); }
+  prevBtn.addEventListener('click', function(){ go(i-1); restart(); });
+  nextBtn.addEventListener('click', function(){ go(i+1); restart(); });
+  section.addEventListener('mouseenter', stop);
+  section.addEventListener('mouseleave', start);
+  section.addEventListener('focusin', stop);
+  section.addEventListener('focusout', start);
+  root.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight'){ go(i+1); restart(); }
+    if(e.key === 'ArrowLeft'){ go(i-1); restart(); }
+  });
+  var touchX = null;
+  root.addEventListener('touchstart', function(e){ touchX = e.touches[0].clientX; }, {passive:true});
+  root.addEventListener('touchend', function(e){
+    if(touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if(Math.abs(dx) > 45){ go(i + (dx < 0 ? 1 : -1)); restart(); }
+    touchX = null;
+  }, {passive:true});
+  bars.querySelectorAll('button').forEach(function(b, k){ b.classList.toggle('on', k === 0); });
+  start();
+})();
+</script>
+
+
+
+</body>
+</html>

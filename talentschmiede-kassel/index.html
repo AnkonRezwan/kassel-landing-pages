@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TALENTSCHMIEDE KASSEL — Fußballschule für Kinder & Jugendliche (7–18)</title>
+<meta name="description" content="„Erfolg ist kein Zufall. Talent ohne harte Arbeit ist nichts.“ Individuelles Fußballtraining in Kleingruppen in der Indoor-Soccer-Halle Kassel.">
+<link rel="icon" href="assets/img/logo-dark.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,600;1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0c0c0e;--dark2:#17171a;--white:#fff;--gray:#e9e7e1;--gray2:#f3f1ec;--ink:#141416;--mut:#5d5d58;--mutd:#a6a6a1;--line:rgba(20,20,22,.12);--lined:rgba(255,255,255,.16);--red:#d92431;--r:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--ink);font-family:"Barlow",system-ui,sans-serif;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+.wrap{max-width:1368px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;line-height:.98}
+.label{font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:13px;color:var(--mut);margin-bottom:14px}
+.label::before{content:"";display:inline-block;width:9px;height:9px;background:var(--red);margin-right:10px;vertical-align:1px}
+.on-dark .label{color:var(--mutd)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:15px 30px;font-size:16px;border:0;border-radius:10px;cursor:pointer;font-family:"Barlow"}
+.btn:hover{filter:brightness(1.12)}
+.btn.dark{background:var(--ink)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{border-color:#fff;filter:none;background:rgba(255,255,255,.08)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--black);border-bottom:1px solid var(--lined)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:10px 0;gap:20px}
+.nav .side{display:flex;gap:28px;align-items:center}
+.nav .side.right{justify-content:flex-end}
+.nav a.lnk{color:#e8e5df;text-decoration:none;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.05em}
+.nav a.lnk:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.crest{height:60px;width:auto}
+.burger{display:none}
+/* hero */
+.hero{position:relative;min-height:94vh;display:flex;flex-direction:column;overflow:hidden;background:var(--black)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:84% 24%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,14,.62) 0%,rgba(12,12,14,.55) 45%,rgba(12,12,14,.9) 100%)}
+.hero .inner{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 0 40px}
+.hero .label{color:#d8d5cf}
+.hero h1{color:#fff;font-size:clamp(58px,10vw,148px);font-weight:800;font-style:italic;letter-spacing:.002em}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:2px #fff}
+.hero p.lead{color:#e3ded6;max-width:62ch;margin:26px auto 34px;font-size:19px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.facts{position:relative;border-top:1px solid var(--lined)}
+.facts .row{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts .cell{padding:22px 26px;border-right:1px solid var(--lined)}
+.facts .cell:last-child{border-right:0}
+.facts b{font-family:"Barlow Condensed";font-size:40px;font-weight:700;color:#fff;display:block;line-height:1}
+.facts span{color:var(--mutd);text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:600}
+/* sections */
+section{padding:126px 0}
+.sec-head{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:end;margin-bottom:64px}
+.sec-head h2{font-size:clamp(44px,6vw,80px);font-weight:700;font-style:italic;color:var(--ink)}
+.sec-head .side p{color:var(--mut);font-size:18px}
+.on-dark h2{color:#fff}
+h2.big{font-size:clamp(44px,6vw,80px);font-weight:700;font-style:italic}
+/* about collage */
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.collage{position:relative;padding-bottom:74px}
+.collage .main{width:88%;height:540px;object-fit:cover;border-radius:20px}
+.collage .small{position:absolute;right:0;bottom:0;width:52%;height:260px;object-fit:cover;object-position:50% 50%;border-radius:20px;border:8px solid #fff}
+.badge{position:absolute;top:-26px;left:-14px;width:132px;height:132px;border-radius:50%;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px}
+.badge b{font-family:"Barlow Condensed";font-size:40px;line-height:1}
+.badge span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mutd);font-weight:700}
+.about .quotes{border-left:3px solid var(--ink);padding-left:22px;margin:26px 0}
+.about blockquote{font-family:"Barlow Condensed";font-size:clamp(28px,3vw,40px);font-weight:700;font-style:italic;text-transform:uppercase;line-height:1.05}
+.about cite{display:block;font-style:normal;color:var(--mut);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px;margin-top:6px}
+.light p{color:#3d3d39;margin-bottom:18px;font-size:18px}
+.light p strong{color:var(--ink)}
+/* system rows */
+.sys-list{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.sys-item{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:26px 0;border-top:1px solid var(--line)}
+.sys-item .n{font-family:"Barlow Condensed";font-weight:700;font-size:22px;color:var(--mut)}
+.sys-item h3{font-size:29px;font-weight:700;font-style:italic;margin-bottom:6px}
+.sys-item p{color:var(--mut);font-size:16px}
+/* programme rows */
+.prog-wrap{display:grid;grid-template-columns:1.55fr .85fr;gap:56px;align-items:start}
+.prow{border-top:1px solid var(--line);padding:30px 0 34px;position:relative}
+.prow:last-child{border-bottom:1px solid var(--line)}
+.prow .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.prow .idx{color:var(--mut);font-weight:700;letter-spacing:.2em;font-size:13px}
+.prow .ages{color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin:4px 0 14px}
+.prow h3{font-size:clamp(36px,4vw,54px);font-weight:700;font-style:italic}
+.prow p{color:#3d3d39;margin:12px 0 18px;max-width:64ch}
+.prow p strong{color:var(--ink)}
+.arrowbtn{display:inline-flex;width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;align-items:center;justify-content:center;text-decoration:none;font-size:24px}
+.arrowbtn:hover{filter:brightness(1.15)}
+.prog-photo{position:sticky;top:110px}
+.prog-photo img{width:100%;height:640px;object-fit:cover;border-radius:20px}
+/* dark split (Gazi) */
+.split-dark{display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;align-items:center}
+.split-dark img{width:100%;height:620px;object-fit:cover;object-position:top;border-radius:20px}
+.split-dark p{color:#d9d5ce;margin-bottom:18px;font-size:18px}
+.split-dark p strong{color:#fff}
+.factlist{margin:26px 0 34px;border-top:1px solid var(--lined)}
+.factlist li{list-style:none;display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px solid var(--lined)}
+.factlist li b{color:#fff}
+.factlist li span{color:var(--mutd);text-align:right}
+/* team */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.person img{width:100%;height:360px;object-fit:cover;object-position:top;border-radius:16px}
+.person h3{font-size:30px;font-weight:700;font-style:italic;margin-top:18px}
+.person .role{color:var(--mut);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px;margin:4px 0 8px}
+.person p{color:var(--mut);font-size:15px}
+/* prices */
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.price{background:#fff;border-radius:var(--r);padding:40px 34px}
+.price.dark{background:var(--ink);color:#fff}
+.price h3{font-size:19px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.price .amount{font-family:"Barlow Condensed";font-size:76px;font-weight:700;line-height:1;margin:16px 0 2px}
+.price .per{color:var(--mut);font-weight:600}
+.price.dark .per{color:var(--mutd)}
+.price ul{list-style:none;margin:22px 0 28px;display:grid;gap:12px;border-top:1px solid var(--line);padding-top:22px}
+.price.dark ul{border-top-color:var(--lined)}
+.price li{color:#3d3d39}
+.price.dark li{color:#ddd9d2}
+.price li::before{content:"— ";color:var(--mut)}
+.trial{margin-top:22px;background:var(--ink);border-radius:var(--r);padding:36px 40px;display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.trial b{font-family:"Barlow Condensed";font-size:36px;font-style:italic;text-transform:uppercase;color:#fff}
+.trial p{color:var(--mutd);flex:1;min-width:280px}
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review{background:var(--gray2);border-radius:var(--r);padding:32px}
+.review .stars{color:var(--ink);letter-spacing:.22em;font-size:14px;margin-bottom:14px}
+.review p{color:#3d3d39;font-size:16px}
+.review .who{margin-top:18px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:13px}
+.review .who span{color:var(--mut);font-weight:600}
+/* faq */
+.faq-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+details{background:#fff;border-radius:14px;margin-bottom:12px}
+summary{cursor:pointer;padding:22px 26px;font-family:"Barlow Condensed";font-size:25px;font-weight:600;text-transform:uppercase;list-style:none;display:flex;justify-content:space-between;gap:18px;align-items:center}
+summary::after{content:"+";font-size:32px;line-height:.8}
+details[open] summary::after{content:"–"}
+details .ans{padding:0 26px 26px;color:#3d3d39;max-width:92ch}
+details .ans p{margin-bottom:12px}
+/* form */
+.formwrap{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.formwrap img{width:100%;height:580px;object-fit:cover;border-radius:20px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+label{font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12.5px;color:var(--mutd)}
+input,select,textarea{background:var(--dark2);border:1px solid var(--lined);color:#fff;padding:15px 16px;font:inherit;font-size:16px;width:100%;border-radius:10px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--red)}
+form .btn{width:auto;align-self:flex-start}
+/* cta band */
+.cta-band{background:var(--red);padding:88px 0}
+.cta-band .row{display:flex;gap:40px;align-items:center;flex-wrap:wrap}
+.cta-band h2{color:#fff;font-size:clamp(46px,7vw,96px);font-weight:800;font-style:italic;flex:1;min-width:300px}
+.cta-band p{color:rgba(255,255,255,.92);max-width:52ch;margin-top:14px;font-size:18px}
+.cta-band .btn{background:var(--ink)}
+/* footer */
+footer{background:var(--black);padding:70px 0 34px}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:48px;padding-bottom:46px;border-bottom:1px solid var(--lined)}
+footer h4{font-family:"Barlow Condensed";font-size:21px;text-transform:uppercase;margin-bottom:16px;color:#fff}
+footer p,footer a{color:var(--mutd);text-decoration:none;line-height:1.7}
+footer a:hover{color:#fff}
+.foot ul{list-style:none;display:grid;gap:10px}
+.legal{display:flex;justify-content:space-between;gap:20px;padding-top:24px;color:var(--mutd);font-size:14px;flex-wrap:wrap}
+.foot .crest{height:92px;width:auto;margin-bottom:18px}
+@media(max-width:1000px){.sec-head,.about,.split-dark,.prog-wrap,.faq-wrap,.formwrap{grid-template-columns:1fr}.sys-list{grid-template-columns:1fr}.team{grid-template-columns:repeat(2,1fr)}.prices,.reviews{grid-template-columns:1fr}.facts .row{grid-template-columns:repeat(2,1fr)}.facts .cell:nth-child(2){border-right:0}.prog-photo{position:static}.prog-photo img{height:380px}.foot{grid-template-columns:1fr}.nav .side a.lnk{display:none}.collage .main{height:420px}}
+@media(max-width:560px){.team{grid-template-columns:1fr}form{grid-template-columns:1fr}section{padding:78px 0}.hero h1{font-size:60px}.badge{width:108px;height:108px}}
+
+
+
+/* review carousel */
+.revsec{background:var(--black);color:#fff}
+.revsec .sec-head h2{color:#fff}
+.revsec .sec-head .side p{color:var(--mutd)}
+.carousel{display:grid;grid-template-columns:.82fr 1.18fr;gap:60px;align-items:center}
+.rev-photo{position:relative}
+.rev-photo img{width:100%;height:560px;object-fit:cover;border-radius:20px;transition:opacity .35s ease}
+.rev-photo img.fading{opacity:.25}
+.rev-body{min-height:430px;display:flex;flex-direction:column}
+.rev-body .stars{color:#fff;letter-spacing:.3em;font-size:17px;margin-bottom:20px}
+.rev-body blockquote{font-family:"Barlow Condensed";font-size:clamp(26px,2.9vw,38px);font-weight:600;font-style:italic;text-transform:uppercase;line-height:1.12;color:#fff}
+.rev-body .who{margin-top:22px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:15px}
+.rev-body .who span{color:var(--mutd);font-weight:600}
+.rev-bottom{display:flex;align-items:center;gap:26px;margin-top:42px}
+.rev-bars{display:flex;gap:8px;flex:1}
+.rev-bars button{flex:1;height:5px;border:0;border-radius:3px;background:rgba(255,255,255,.25);cursor:pointer;padding:0}
+.rev-bars button.on{background:#fff}
+.rev-nav{display:flex;gap:10px}
+.rev-nav button{width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.rev-nav button:hover{background:var(--red);border-color:var(--red)}
+@media(max-width:1000px){.carousel{grid-template-columns:1fr}.rev-photo img{height:400px}.rev-body{min-height:0}}
+
+.split2{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.video-box{position:relative;border-radius:20px;overflow:hidden;background:#000}
+.video-box img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.video-box iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+.video-play{position:absolute;inset:0;margin:auto;width:88px;height:88px;border-radius:50%;border:0;background:var(--red);color:#fff;font-size:34px;cursor:pointer}
+.video-play:hover{filter:brightness(1.15)}
+@media(max-width:1000px){.split2{grid-template-columns:1fr}}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--mutd);text-transform:none;letter-spacing:0;font-weight:500}
+.check input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--red)}
+.check a{color:#fff}
+.vid-txt p{color:#d9d5ce}
+.vid-txt p strong{color:#fff}
+#training-video .video-box{align-self:center}
+.sec-head>*{min-width:0}
+html{overflow-x:hidden}
+@media(max-width:640px){.legal{flex-direction:column;gap:8px}}
+.sec-head{align-items:center}
+
+@media(max-width:1000px){
+  .sec-head{margin-bottom:34px;gap:18px}
+  .sec-head .side p{margin-top:0}
+  .about,.split,.split2,.split-dark,.formwrap,.faq-wrap,.prog-wrap,.visit-card{row-gap:36px}
+  .sysgrid{margin-top:36px}
+}
+@media(max-width:640px){.sec-head h2,h2.big{font-size:clamp(34px,9.5vw,44px)}}
+
+@media(max-width:1000px){
+  .nav{grid-template-columns:auto 1fr}
+  .nav .side:first-child{display:none}
+  .nav>a{justify-self:start}
+}
+@media(max-width:640px){.hero img.bg{object-position:58% 18%}}
+@media(max-width:1000px){.nav{padding:15px}}
+@media(max-width:640px){.collage .small{object-position:12% 50%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="side"><a class="lnk" href="#ueber-uns">Über uns</a><a class="lnk" href="#programm">Programm</a></div>
+    <a href="#top" aria-label="Talentschmiede Kassel"><img class="crest" src="assets/img/crest.png" alt="Talentschmiede Kassel Logo"></a>
+    <div class="side right"><a class="lnk" href="#team">Trainer</a><a class="lnk" href="#preise">Preise</a><a class="btn" href="#anmeldung">Probetraining</a></div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <img class="bg" src="assets/img/hero.jpg" alt="Trainer Gazi Avakhti mit Fußball in der Indoor-Soccer-Halle Kassel">
+    <div class="shade"></div>
+    <div class="inner wrap">
+      <p class="label">Talentschmiede Kassel E.V. — Fußballschule in der Indoor-Soccer-Halle</p>
+      <h1>Wer den Ball beherrscht, <span class="outline">dominiert das Spiel</span></h1>
+      <p class="lead">Das Training der TALENTSCHMIEDE KASSEL legt den Fokus auf exzellente Technik, sauberes Passspiel, starke Torabschlüsse, selbstbewusstes Dribbling, starke Athletik, taktisches Verständnis und mentale Stärke um im Spiel jederzeit den Unterschied zu machen – die Bausteine für außergewöhnliche Leistungen auf dem Platz!</p>
+      <div class="cta">
+        <a class="btn" href="#anmeldung">Probetraining anfragen</a>
+        <a class="btn ghost" href="#programm">Programme ansehen</a>
+      </div>
+    </div>
+    <div class="facts"><div class="wrap row" style="padding-top:0;padding-bottom:0">
+      <div class="cell"><b>7–18 Jahre</b><span>Alter — alle willkommen</span></div>
+      <div class="cell"><b>4–8 Kinder</b><span>Pro Trainer &amp; Gruppe</span></div>
+      <div class="cell"><b>60 Minuten</b><span>Jede Trainingseinheit</span></div>
+      <div class="cell"><b>120 €</b><span>Testmonat, bis zu 4× Training</span></div>
+    </div></div>
+  </section>
+
+
+
+  <section id="ueber-uns" style="background:#fff">
+    <div class="wrap about">
+      <div class="collage">
+        <span class="badge"><b>40</b><span>Jahren Praxis-Erfahrung</span></span>
+        <img class="main" src="assets/img/about-main.jpg" alt="Trainer und Kinder in der Indoor-Soccer-Halle Kassel">
+        <img class="small" src="assets/img/collage-small.jpg" alt="Ball und Hütchen auf dem Kunstrasen">
+      </div>
+      <div class="light">
+        <p class="label">Über uns</p>
+        <h2 class="big">Wir sind mehr als nur eine Fußballschule</h2>
+        <p>Diese motivierenden Zitate sind von Pelé und Cristiano Ronaldo! Sie gehören unumstritten zu den BESTEN, die es je gegeben hat und sie beschreiben genau das, wofür auch die TALENTSCHMIEDE KASSEL steht.</p>
+        <p>Diese Sprüche sollen dazu anregen, sowohl das eigene Talent zu erkennen und zu nutzen, als auch die notwendige harte Arbeit und Disziplin zu leisten, um im Sport erfolgreich zu sein und sich als Persönlichkeit zu entwickeln.</p>
+        <p><strong>Das Training der TALENTSCHMIEDE KASSEL dient der individuellen Förderung eines jeden Spielers und steht nicht in KONKURRENZ zum eigentlichen Vereinstraining, sondern ist eine wichtige und optimale ERGÄNZUNG!</strong></p>
+        <div class="quotes">
+          <blockquote>„Erfolg ist kein Zufall“</blockquote><cite>Pelé</cite>
+          <blockquote style="margin-top:18px">„Talent ohne harte Arbeit ist nichts“</blockquote><cite>Cristiano Ronaldo</cite>
+        </div>
+        <a class="btn" href="#anmeldung" style="margin-top:8px">Kontaktiere uns</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--gray)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Das System</p><h2>Das ganzheitliche Talentschmiede-System</h2></div>
+        <div class="side"><p>Bei uns bekommst du das ganzheitliche Talentschmiede-System — acht Bausteine für Technik, Athletik und Kopf. Unsere Spezialisten erstellen individuelle Trainingspläne für Schnelligkeit, Kraft und Fitness.</p></div>
+      </div>
+      <div class="sys-list">
+        <div class="sys-item"><span class="n">01</span><div><h3>Balltechnik</h3><p>Viele Ballkontakte, beidfüßiges Training, maximale Präzision um jederzeit reagieren zu können.</p></div></div>
+        <div class="sys-item"><span class="n">02</span><div><h3>Passspiel</h3><p>Ballannahme/-mitnahme: Flache und hohe Bälle auch in Bedrängnis meistern, perfekter erster Kontakt.</p></div></div>
+        <div class="sys-item"><span class="n">03</span><div><h3>Selbstbewusst dribbeln</h3><p>1 gegen 1 (defensiv &amp; offensiv). Selbstbewusst dribbeln, tricksen und clever verteidigen. Tipps und Tricks.</p></div></div>
+        <div class="sys-item"><span class="n">04</span><div><h3>Spielintelligenz</h3><p>Spielsituationen vorausschauend erkennen, sehen und direkt clever handeln.</p></div></div>
+        <div class="sys-item"><span class="n">05</span><div><h3>Schnelligkeit</h3><p>Schnelle Antritte, blitzschnelle Reaktionen – mental und physisch schneller reagieren.</p></div></div>
+        <div class="sys-item"><span class="n">06</span><div><h3>Torabschluss</h3><p>Mache jeden Schuss zu einer Gefahr für den Gegner. Wir zeigen dir die perfekte Schusstechnik.</p></div></div>
+        <div class="sys-item"><span class="n">07</span><div><h3>Mehr Kraft</h3><p>Steigerung der allgemeinen Kraft mit gezielten altersgerechten Kraftübungen.</p></div></div>
+        <div class="sys-item"><span class="n">08</span><div><h3>Pläne für zu Hause</h3><p>Unsere Spezialisten erstellen individuelle Trainingspläne für Schnelligkeit, Kraft und Fitness.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="training-video" class="on-dark" style="background:var(--black)">
+    <div class="wrap">
+      <div class="split2">
+      <div class="light vid-txt">
+          <p class="label">Training</p>
+          <h2 class="big" style="color:#fff;font-size:clamp(40px,4.6vw,66px);margin-bottom:22px">Das Training der Talentschmiede Kassel</h2>
+        <p>Das Training der TALENTSCHMIEDE KASSEL legt den Fokus auf exzellente Technik, sauberes Passspiel, starke Torabschlüsse, selbstbewusstes Dribbling, starke Athletik, taktisches Verständnis und mentale Stärke um im Spiel jederzeit den Unterschied zu machen – die Bausteine für außergewöhnliche Leistungen auf dem Platz!</p>
+        <p>Das Training der TALENTSCHMIEDE KASSEL dient der individuellen Förderung eines jeden Spielers und steht nicht in KONKURRENZ zum eigentlichen Vereinstraining, sondern ist eine wichtige und optimale ERGÄNZUNG!</p>
+        <a class="btn" href="#anmeldung">Kontaktiere uns für weitere Informationen</a>
+      </div>
+      <div class="video-box" data-video>
+        <img src="assets/img/video-poster.jpg" alt="Kind beim Dribbling um Hütchen, Trainer kniet daneben">
+        <button class="video-play" type="button" aria-label="Video abspielen">▶</button>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section id="programm" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Dienstleistungen</p><h2>Unsere Programme</h2></div>
+        <div class="side"><p>Vier Trainingsprogramme für Feldspieler und Torhüter — in der Indoor-Soccer-Halle in Kassel, in Kleingruppen von 4 bis 8 Kindern pro Trainer. Jede Einheit dauert 60 Minuten.</p></div>
+      </div>
+      <div class="prog-wrap">
+        <div>
+          <article class="prow">
+            <div class="top"><span class="idx">01</span></div>
+            <h3>Basic</h3>
+            <p class="ages">Alterstufen 7–9 Jahren, 10–14 Jahren</p>
+            <p>Im TALENTSCHMIEDE BASIC Training erlernen die Kinder im Alter von 7 bis 14 Jahren die Grundlagen des Fußballspielens in der besonderen Art der TALENTSCHMIEDE. Der Fokus liegt hierbei insbesondere darauf, dass die Kinder viele Ballkontakte bekommen und keine unnötigen Wartezeiten haben. Das spezielle System der TALENTSCHMIEDE basiert darauf, dass alle Ballübungen immer beidfüßig trainiert werden. Balltechnik, Passspiel, Ballan- und mitnahme, Schusstechnik, Dribbling uvm.</p>
+            <a class="arrowbtn" href="#anmeldung" aria-label="Basic anfragen">→</a>
+          </article>
+          <article class="prow">
+            <div class="top"><span class="idx">02</span></div>
+            <h3>Professional</h3>
+            <p class="ages">Alterstufen 7–10 Jahren, 11–14 Jahren, 15–18 Jahren</p>
+            <p>Das TALENTSCHMIEDE PROFESSIONAL Training ist speziell für schon fortgeschrittene, talentierte und ambitionierte Spieler im Alter von 7 bis 18 Jahren konzipiert. Mit modernsten Methoden und dem einzigartigen TALENTSCHMIEDE System verfeinern wir Technik, Ballgefühl, Kraft, Spielverständnis, Schnelligkeit und Mentalität und gehen mit dir gemeinsam auf die nächste STUFE – maximale Fortschritte und sichtbaren Erfolg.</p>
+            <a class="arrowbtn" href="#anmeldung" aria-label="Professional anfragen">→</a>
+          </article>
+          <article class="prow">
+            <div class="top"><span class="idx">03</span></div>
+            <h3>Torwart-Training</h3>
+            <p class="ages">7–10 Jahren, 11–14 Jahren, 15–18 Jahren</p>
+            <p>Die TALENTSCHMIEDE KASSEL bietet mit seinen erfahrenen Trainern, neben dem normalen Training für Feldspieler, selbstverständlich auch spezielles Torwart-Training an. Das TALENTSCHMIEDE TORWART-TRAINING basiert nicht nur auf den normalen Standard-Grundlagen für Torhüter wie fangen, fallen, fliegen, aufnehmen, sichern, etc.! Jeder moderne Torhüter a la Manuel Neuer sollte auch ein guter Fußballspieler sein. Daher legen wir auch großen Wert darauf, dass auch die Technik mit dem Fuß intensiv trainiert wird, sodass der Torhüter jede Situation im Spiel mit dem Fuß am Ball problemlos meistert. Spielen von präzisen Pässen, Ballannahme und Ballmitnahme, schlagen von langen präzisen Bällen, Ballgefühl und Ballkontrolle uvm.</p>
+            <a class="arrowbtn" href="#anmeldung" aria-label="Torwart-Training anfragen">→</a>
+          </article>
+          <article class="prow">
+            <div class="top"><span class="idx">04</span></div>
+            <h3>1:1 &amp; 1:2 Personal Coaching</h3>
+            <p class="ages">Effektiver geht's nicht!!!</p>
+            <p>Bist du bereit, dein volles Potenzial auszuschöpfen? In meinen intensiven Einzeltrainings bringe ich dich an deine Leistungsgrenze – und darüber hinaus! Als erfahrener Coach, der bereits Profis trainiert hat, weiß ich genau, wie ich das Beste aus deinem Kind herausholen kann. In unserer coolen TALENTSCHMIEDE SOCCER HALLE – erwartet dich ein einzigartiges, individuell auf dich abgestimmtes Training mit professionellem Equipment.</p>
+            <p><strong>1:1 Coaching/Einzeltraining</strong> — Individuelles Personal Training, das perfekt auf das Ziel deines Kindes zugeschnitten ist. Wir fördern positionsspezifische Fähigkeiten und helfen deinem Kind, sich von anderen abzuheben.</p>
+            <p><strong>1:2 Coaching/Zweiertraining</strong> — Das perfekte Zusammenspiel aus individueller Förderung und Teamdynamik. Zwei Talente, ein ZIEL! Wir stärken Technik, Kraft, Schnelligkeit, Torschuss, Präzision, Spielverständnis, Wille, Disziplin und Motivation um TALENTE auf das nächste Level zu bringen.</p>
+            <a class="arrowbtn" href="#anmeldung" aria-label="Personal Coaching anfragen">→</a>
+          </article>
+        </div>
+        <figure class="prog-photo"><img src="assets/img/programm.jpg" alt="Junger Spieler beim Training in der Halle"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="gazi" class="on-dark" style="background:var(--black)">
+    <div class="wrap split-dark">
+      <img src="assets/img/team-1.jpg" alt="Gazi Avakhti, Gründer der Talentschmiede">
+      <div>
+        <p class="label">Lerne Gazi kennen</p>
+        <h2 class="big" style="color:#fff;margin-bottom:22px">Ich bin Gazi Avakhti</h2>
+        <p>Ich bin Gazi Avakhti, ehemaliger Fußballprofi, zertifizierter Fitness-, Athletik- und Ernährungsspezialist.</p>
+        <p>In der TALENTSCHMIEDE KASSEL bieten wir deinem Kind ein unvergleichliches dynamisches Umfeld mit vielen neuen Herausforderungen. Wir bieten deinem Kind top ausgebildete und vor allem engagierte Trainer mit professionellem Hintergrund und langjähriger Erfahrung im Profifußball. Wir arbeiten mit Profi-Equipment und trainieren nach den neuesten Trainings-Methodiken und das alles in einer super coolen und top ausgestatteten neuen Indoor-Soccer-Halle in KASSEL.</p>
+        <ul class="factlist">
+          <li><b>40 Jahre Praxis-Erfahrung</b><span>Ehemaliger Fußballprofi</span></li>
+          <li><b>Über 18.000 Trainings</b><span>Personal Trainer-Erfahrung</span></li>
+          <li><b>Kindermannschaft</b><span>Langjähriger Coach &amp; Familienvater</span></li>
+          <li><b>Spieler &amp; Trainer</b><span>Leidenschaftlicher Fußballer</span></li>
+        </ul>
+        <a class="btn" href="#anmeldung">Kontaktiere uns für weitere Informationen</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Wer wir sind</p><h2>Unser außergewöhnliches Team</h2></div>
+        <div class="side"><p>Unser außergewöhnliches Team der Talentschmiede — top ausgebildete und engagierte Trainer mit professionellem Hintergrund.</p></div>
+      </div>
+      <div class="team">
+        <div class="person"><img src="assets/img/team-1.jpg" alt="Gazi Avakhti"><h3>Gazi Avakhti</h3><p class="role">Gründer der Talentschmiede</p><p>Ehemaliger Fußballprofi mit 40-Jahren Praxis-Erfahrung. Personal Trainer mit Erfahrung aus über 18.000 absolvierten Trainings.</p></div>
+        <div class="person"><img src="assets/img/team-2.jpg" alt="Wim Groß"><h3>Wim Groß</h3><p class="role">Trainer</p><p>Trainer der TALENTSCHMIEDE KASSEL E.V.</p></div>
+        <div class="person"><img src="assets/img/team-3.jpg" alt="Tadija Perkunic"><h3>Tadija Perkunic</h3><p class="role">Trainer</p><p>Trainer der TALENTSCHMIEDE KASSEL E.V.</p></div>
+        <div class="person"><img src="assets/img/team-4.jpg" alt="Jerome Denzien"><h3>Jerome Denzien</h3><p class="role">Torwart-Trainer</p><p>Torwart-Trainer der TALENTSCHMIEDE KASSEL E.V.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="preise" style="background:var(--gray)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Preise</p><h2>Talentschmiede Preise</h2></div>
+        <div class="side"><p>Jede Trainingseinheit dauert 60 Minuten. Starte mit einem Testmonat und lerne Trainer, System und Halle kennen.</p></div>
+      </div>
+      <div class="prices">
+        <div class="price">
+          <h3>3 Monate Mitgliedschaft</h3>
+          <div class="amount">140 €</div><span class="per">pro Monat</span>
+          <ul><li>1× pro Woche Training — 140 €/Monat</li><li>2× pro Woche Training — 210 €/Monat</li><li>60 Minuten pro Einheit</li></ul>
+          <a class="btn dark" href="#anmeldung">Mitgliedschaft anfragen</a>
+        </div>
+        <div class="price dark">
+          <h3>6 Monate Mitgliedschaft</h3>
+          <div class="amount">120 €</div><span class="per">pro Monat</span>
+          <ul><li>1× pro Woche Training — 120 €/Monat</li><li>2× pro Woche Training — 190 €/Monat</li><li>60 Minuten pro Einheit</li></ul>
+          <a class="btn" href="#anmeldung">Mitgliedschaft anfragen</a>
+        </div>
+        <div class="price">
+          <h3>12 Monate Mitgliedschaft</h3>
+          <div class="amount">100 €</div><span class="per">pro Monat</span>
+          <ul><li>1× pro Woche Training — 100 €/Monat</li><li>2× pro Woche Training — 180 €/Monat</li><li>60 Minuten pro Einheit</li></ul>
+          <a class="btn dark" href="#anmeldung">Mitgliedschaft anfragen</a>
+        </div>
+      </div>
+      <div class="trial">
+        <b>Testmonat — 120 €</b>
+        <p>Wir bieten allen Kindern die Möglichkeit, einen Testmonat mit bis zu 4× Training in dem Monat zu absolvieren, sodass das Kind die Möglichkeit hat die Trainer und das System kennenzulernen.</p>
+        <a class="btn" href="#anmeldung">Probetraining machen</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="bewertungen" class="revsec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Bewertungen</p><h2>Unsere Kunden lieben uns</h2></div>
+        <div class="side"><p>Das denken die Eltern über unser TALENTSCHMIEDE TRAINING. Zwölf Stimmen von Eltern — blättere dich durch.</p></div>
+      </div>
+      <div class="carousel" data-carousel tabindex="0" aria-label="Bewertungen Karussell">
+        <figure class="rev-photo">
+          <img src="assets/img/rev-ts-01.jpg" alt="Kinder feiern nach einem Tor in der Halle">
+        </figure>
+        <div class="rev-body">
+          <div class="stars">★★★★★</div>
+          <blockquote>Das Fußballtraining überzeugt durch eine tolle Mischung aus Spaß, Technik und Teamgeist. Die Trainer gestalten jede Einheit mit spürbarer Leidenschaft und motivieren die Kinder, ihr Bestes zu geben. Es ist schön zu sehen, mit wie viel Freude und Begeisterung mein Kind dabei ist. Die Anlage bietet dafür perfekte Bedingungen und sorgt für eine rundum positive und familiäre Trainingsatmosphäre.</blockquote>
+          <p class="who">Ylyas <span>Elternstimme</span></p>
+        </div>
+      </div>
+      <div class="rev-bottom">
+        <div class="rev-bars"></div>
+        <div class="rev-nav">
+          <button class="rev-prev" type="button" aria-label="Vorherige Bewertung">←</button>
+          <button class="rev-next" type="button" aria-label="Nächste Bewertung">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fragen" style="background:var(--gray)">
+    <div class="wrap faq-wrap">
+      <div>
+        <p class="label">FAQ</p>
+        <h2 class="big">Häufig gestellte Fragen</h2>
+        <p style="color:var(--mut);margin:18px 0 26px;font-size:18px">Hier bekommst du Antworten auf häufig gestellte Fragen. Wenn du eine Frage hast, die hier nicht beantwortet wird, kannst du uns eine Email schreiben oder uns persönlich vor Ort ansprechen.</p>
+        <a class="btn dark" href="mailto:info@talentschmiede-kassel.de">Email schreiben</a>
+      </div>
+      <div>
+        <details><summary>Warum ist das Training anders als im Verein?</summary><div class="ans"><p>Im Vereinstraining geht es hauptsächlich um die Mannschaft, um das Zusammenspiel der einzelnen Spieler in der Mannschaft und in einem Spiel. Hier werden meist Inhalte trainiert, die wichtig sind für die Mannschaft und die individuelle Ausbildung kommt daher meist viel zu kurz.</p><p>Das Training der TALENTSCHMIEDE KASSEL E.V. dient insbesondere der individuellen Förderung eines JEDEN Spielers und steht nicht in Konkurrenz zum eigentlichen Vereinstraining, sondern ist eine wichtige bzw. eine optimale ERGÄNZUNG!</p></div></details>
+        <details><summary>Ist das Training für alle Kinder geeignet?</summary><div class="ans"><p>Die TALENTSCHMIEDE KASSEL E.V. ist für ALLE Kinder die gerne Fußball spielen und sich schneller entwickeln wollen. Es spielt keine Rolle ob Junge oder Mädchen, Feldspieler oder Torwart bist. Bei uns sind ALLE willkommen.</p><p>Die Hauptsache ist, dass die Kinder LUST und SPASS am Fußballspielen haben. Das Mindestalter beträgt 7 Jahre und geht bis 18 Jahren.</p></div></details>
+        <details><summary>Wie läuft so ein Training ab?</summary><div class="ans"><p>Jedes Training findet ausschließlich in Kleingruppen statt. Das bedeutet, dass wir in der Regel 4-8 Kinder pro Trainer und Gruppe haben, sodass der Trainer sich zu 100% auf die Gruppe und den Fortschritt eines jeden Kindes konzentrieren kann und das jedes Kind viele Ballkontakte und wenig Standzeiten hat! Das macht das Training umso effektiver und die Kinder können dadurch viel schneller lernen und sich entwickeln.</p></div></details>
+        <details><summary>Was ist der Unterschied zwischen Basic und Professional?</summary><div class="ans"><p>Jedes Training findet ausschließlich in Kleingruppen statt. Das bedeutet, dass wir in der Regel 4-8 Kinder pro Trainer und Gruppe haben, sodass der Trainer sich zu 100% auf die Gruppe und den Fortschritt eines jeden Kindes konzentrieren kann und das jedes Kind viele Ballkontakte und wenig Standzeiten hat! Das macht das Training umso effektiver und die Kinder können dadurch viel schneller lernen und sich entwickeln.</p></div></details>
+        <details><summary>Was ist eine Talentanalyse?</summary><div class="ans"><p>Das einzigartige System der TALENTSCHMIEDE KASSEL bietet seinen Mitgliedern mit einer Talentanalyse eine absolute Besonderheit an.</p><p><strong>Talentanalyse:</strong> Du willst wissen auf welchem Stand dein Kind ist, dann bieten wir dir eine individuelle Entwicklungsbeurteilung deines Kindes an.</p><p>Technik, Athletik, Ballkontrolle, Abschlussstärke, Schnelligkeit, Dribbling, Passspiel, Schusskraft, Kopfballspiel, Spielintelligenz uvm. Beurteilung erfolgt durch erfahrene lizensierte Trainer nach einem professionellem DFB/NLZ Verfahren.</p></div></details>
+        <details><summary>Welche Leistungen werden sonst noch angeboten?</summary><div class="ans"><p>Die TALENTSCHMIEDE KASSEL E.V. bietet eine Reihe von Leistungen an wie: Schnelligkeitstraining, Krafttraining, Gewichtsreduktionstraining, Athletiktraining, Ernährungsberatung, 1:1 Fußballtraining, Kraftausdauertraining uvm.</p><p>Bei weiteren Fragen kannst du gerne einen TRAINER ansprechen.</p></div></details>
+        <details><summary>Kann man das Fitnessstudio auch nutzen?</summary><div class="ans"><p>Das Betreten des Fitnessstudios der TALENTSCHMIEDE KASSEL ist für Kinder bis 16 Jahren nur in Begleitung eines Trainers erlaubt. Kinder/Jugendliche im Alter von 16-18 Jahren dürfen nur Krafttraining machen, wenn sie vorher eine Geräteeinweisung von einem Trainer bekommen haben und die Eltern eine schriftliche Bestätigung unterschrieben haben.</p></div></details>
+        <details><summary>Ab wann macht Krafttraining für mein Kind Sinn?</summary><div class="ans"><p>Krafttraining für Kinder und Jugendliche ist unter bestimmten Bedingungen sinnvoll und kann sogar Vorteile haben, aber es ist wichtig, dass es richtig durchgeführt wird und auf die individuellen Bedürfnisse und Fähigkeiten der Kinder abgestimmt ist. Richtig dosiert ist Krafttraining im Kindes- und Jugendalter keinesfalls ungesund, sondern eine sichere und effektive Maßnahme zur Steigerung der Kraft, zur Förderung der Knochendichte, zur Verletzungsprophylaxe und nicht zuletzt zur Steigerung des Selbstwertgefühls des Kindes.</p></div></details>
+        <details><summary>Gibt es auch Ernährungsberatung?</summary><div class="ans"><p>JA! Ernährung für Sportler ist extrem wichtig! Eine ausgewogene Ernährung ist wichtig für junge Fußballer, um Energie für Training und Spiele zu haben und sich gut zu entwickeln. Es ist wichtig, auf eine gute Flüssigkeitszufuhr, eine ausreichende Proteinversorgung und die richtigen Kohlenhydrate zu achten, sowie Mahlzeiten und Snacks entsprechend zu planen. Schweres Essen vor dem Spiel sollte vermieden werden.</p><p>Ausreichend Flüssigkeit: Wasser ist die beste Wahl, aber auch stark verdünnte Saftschorlen sind geeignet. Kohlenhydrate: Komplexe Kohlenhydrate wie Vollkornbrot, Reis, Kartoffeln und Haferflocken liefern langanhaltende Energie. Proteine: Mageres Fleisch, Fisch, Milchprodukte, Eier, Hülsenfrüchte und Sojaprodukte sind gute Proteinquellen. Obst und Gemüse: Sorgen für wichtige Vitamine und Mineralstoffe. Fette: Gesunde Fette aus Fisch, Nüssen und Samen sind wichtig.</p><p>Gerne können die Eltern auf uns zukommen um weitere Informationen zu erhalten.</p></div></details>
+        <details><summary>Wo kann ich die Talentschmiede Klamotten kaufen?</summary><div class="ans"><p>Die Qualität des Trainings ist uns genauso wichtig, wie die Qualität unserer Klamotten der TALENTSCHMIEDE. ALLE Kinder sollen sich wohl fühlen in unseren Klamotten und daher haben wir uns auch für NIKE als Ausrüster entschieden. Nur das BESTE für die BESTEN!</p><p>Sprich bitte unsere Trainer an, wenn du die TALENTSCHMIEDE NIKE ACADEMY Ausrüstung für dein Kind bestellen willst.</p></div></details>
+        <details><summary>Kann ich die Halle auch privat mieten?</summary><div class="ans"><p>Die außergewöhnliche TALENTSCHMIEDE KASSEL SOCCER Halle ist in der Woche von Mo-Fr von 15:00-19:00 Uhr ausschließlich für die Kinder reserviert. Ab 19:00-22:00 Uhr können auch Firmen die Soccer-Halle buchen. Am Wochenende kann die Halle von 10:00 -19:00 Uhr für Kindergeburtstage oder Team Events angemietet werden.</p><p>Für mehr Infos kannst du einfach unsere Trainer ansprechen oder uns eine Email zusenden.</p></div></details>
+        <details><summary>Gibt es auch ein Ferien-Camp?</summary><div class="ans"><p>Selbstverständlich gibt es auch in der TALENTSCHMIEDE CAMPS! Unsere CAMPS heißen nicht nur anders, sondern sind auch anders. Unsere CAMPS heißen PRO ELITE CAMPS und sind vollgepackt mit Programm. Ein Highlight folgt dem anderen. Action auf 4-5 Areas, tolles Essen, super viel Spaß, STAR-Besuche, Action Games, Beat the Coach, Bubble-Soccer uvm.</p><p>Die Teilnehmer-Anzahl ist streng limitiert... DU MUSST ALSO SCHNELL SEIN, WENN DU DABEI SEIN WILLST ;-)</p></div></details>
+        <details><summary>Kann man ein Probetraining machen?</summary><div class="ans"><p>Selbstverständlich kann man in der TALENTSCHMIEDE KASSEL E.V. auch ein Probetraining machen. Wir bieten allen Kindern die Möglichkeit einen Testmonat mit bis zu 4x Training in dem Monat zu absolvieren, sodass das Kind die Möglichkeit hat die Trainer und das System kennenzulernen und die Trainer ebenfalls die Möglichkeit haben das Kind und auch die Eltern kennenzulernen.</p></div></details>
+        <details><summary>Weitere Vorteile des Talentschmiede Kassel Netzwerks</summary><div class="ans"><p>Unsere TALENTSCHMIEDE Mitglieder haben die Möglichkeit unser breit aufgestelltes Netzwerk zu nutzen. Anbindung an dem TALENTSCHMIEDE-Netzwerk von besten Ärzten, Physiotherapeuten, Ernährungsberatern, Athletiktrainern und Mental Coaches für professionelle Betreuung. Des Weiteren haben wir sehr gute Beziehungen zu vielen Nachwuchsleistungszentren in ganz Deutschland, sodass wir auch gerne bei Bedarf bei der Karriereplanung unterstützen können.</p></div></details>
+        <details><summary>Was ist die Talentschmiede Empfehlung: Wie oft soll ich mein Kind in die Talentschmiede bringen?</summary><div class="ans"><p>Ganz nach dem Prinzip: Viel bringt viel, ist es auch beim TALENTSCHMIEDE Training. Jede Trainingseinheit bringt einen weiter, aber wenn man wirklich langfristige Erfolge sehen will, dann ist KONTINUITÄT, WILLE und DISZIPLIN der Schlüssel zum Erfolg. Denn wer Lust und Spaß am Fussball hat, der wird das Training der TALENTSCHMIEDE lieben. Unsere Empfehlung: 2x pro Woche</p></div></details>
+        <details><summary>Kann man Schnelligkeit trainieren?</summary><div class="ans"><p>Schnelligkeit kann man trainieren. Sprinten ist nicht nur etwas für Leichtathleten. Auch viele Ballsportler müssen immer wieder kurze Strecken in möglichst hohem Tempo zurücklegen. Geschwindigkeit spielt eine Rolle in fast jeder Sportart. Ein schneller, explosiver Angriff, der den Gegner kalt erwischt, kann den Ausschlag für den Sieg geben. Mit unserem kindergerechten TALENTSCHMIEDE SCHNELLIGKEITS-TRAINING kann ein Fußballspieler durch kontinuierliches Training um etwa 10–15 % schneller werden.</p></div></details>
+        <details><summary>Welche Schuhe sind erlaubt?</summary><div class="ans"><p>Der Kunstrasen in der TALENTSCHMIEDE KASSEL ist speziell für Kunstrasenschuhe ausgelegt. Normale Fußball Hallenschuhe sind ebenfalls erlaubt und gut geeignet.</p><p>NOCKENSCHUHE UND STOLLENSCHUHE sind nicht erlaubt! Kinder die keine passenden Schuhe dabei haben, dürfen nicht am Training teilnehmen. SCHMUTZIGE SCHUHE SIND GRUNDSÄTZLICH NICHT ERLAUBT!</p></div></details>
+        <details><summary>Gibt es Torwart-Training?</summary><div class="ans"><p>Die TALENTSCHMIEDE KASSEL E.V. bietet mit seinen erfahrenen Trainern, neben dem normalen Training für Feldspieler, selbstverständlich auch spezielles Torwart-Training an.</p><p>Das TALENTSCHMIEDE TORWART-TRAINING basiert nicht nur auf den normalen Standard-Grundlagen für Torhüter wie fangen, fallen, fliegen, aufnehmen, sichern, etc.! Jeder moderne Torhüter a la Manuel Neuer sollte auch ein guter Fußballspieler sein. Daher legen wir auch großen Wert darauf, dass auch die Technik mit dem Fuß intensiv trainiert wird, sodass der Torhüter jede Situation im Spiel mit dem Fuß am Ball problemlos meistert.</p><p>Spielen von präzisen Pässen, Ballannahme und Ballmitnahme, schlagen von langen präzisen Bällen, Ballgefühl und Ballkontrolle uvm.</p></div></details>
+        <details><summary>Gibt es Umkleidekabinen und Duschen in der Talentschmiede?</summary><div class="ans"><p>Die TALENTSCHMIEDE KASSEL verfügt über einen Bereich in der Halle, wo man sich umziehen kann und seine Trainingstasche verstauen kann. Bestenfalls wäre es, wenn die Kinder direkt umgezogen schon zum Training kommen. Duschen oder Umkleidekabinen gibt es nicht.</p></div></details>
+        <details><summary>Ist es erlaubt Getränke mit in die Talentschmiede Halle mitzunehmen?</summary><div class="ans"><p>Während des TALENTSCHMIEDE Trainings ist es den Kindern nur in den dafür vorgegebenen Bereichen erlaubt Getränke zu sich zu nehmen. Auf der gesamten Kunstrasenfläche ist das ESSEN UND TRINKEN nicht gestattet! Glasflaschen sind ebenfalls nicht erlaubt!</p></div></details>
+        <details><summary>Darf man in der Talentschmiede Essen mit in die Halle nehmen?</summary><div class="ans"><p>Während des TALENTSCHMIEDE Trainings ist es den Kindern nur in den dafür vorgegebenen Bereichen erlaubt Essen zu sich zu nehmen. Auf der gesamten Kunstrasenfläche ist das ESSEN UND TRINKEN nicht gestattet! Bei jeder Buchung ist ein Aufenthalt von jeweils 1 Std. in unserem Partyraum inbegriffen. Hier können mitgebrachte Speisen wie Kuchen, Kekse, Pizza etc. beliebig geschlemmt werden.</p></div></details>
+        <details><summary>Was ist der Soccer Kindergeburtstag?</summary><div class="ans"><p>Beim SOCCER KINDERGEBURTSTAG in der TALENTSCHMIEDE KASSEL kannst du alle deine Freunde zu einer absoluten Fußball-Party einladen. Du kannst den Platz volle 2 Stunden nutzen und kannst dir deinen Geburtstagskuchen anschließend in dem VIP PARTYRAUM so richtig schmecken lassen. Auch für Kids die kein Fussball spielen gibt es viele tolle andere Attraktionen wie Tischfußball, Cornhole etc.</p></div></details>
+        <details><summary>Was ist das Mindestalter für Bubble Soccer?</summary><div class="ans"><p>BUBBLE SOCCER ist für Kinder im Alter von 7-16 Jahren. Die Kinder sollten dabei eine Mindestgröße von 1,20m haben, sodass Sie auch problemlos in die kindergerechten BUBBLES reinkommen.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="anmeldung" class="on-dark" style="background:var(--black)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="label">Kontakt</p><h2 style="color:#fff">Probetraining anfragen</h2></div>
+        <div class="side"><p style="color:var(--mutd)">Kontaktiere uns für weitere Informationen. Testmonat 120 €, bis zu vier Einheiten in der Indoor-Soccer-Halle.</p></div>
+      </div>
+      <div class="formwrap">
+        <form action="mailto:info@talentschmiede-kassel.de" method="post" enctype="text/plain">
+          <div class="field"><label for="f-vorname">Vorname *</label><input id="f-vorname" name="Vorname" type="text" autocomplete="given-name" required></div>
+          <div class="field"><label for="f-nachname">Nachname *</label><input id="f-nachname" name="Nachname" type="text" autocomplete="family-name" required></div>
+          <div class="field"><label for="f-email">E-Mail *</label><input id="f-email" name="Email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="f-telefon">Telefon *</label><input id="f-telefon" name="Telefon" type="tel" autocomplete="tel" required></div>
+          <div class="field"><label for="f-jahrgang">Geburtsjahr *</label><input id="f-jahrgang" name="Geburtsjahr" type="text" inputmode="numeric" placeholder="Zum Beispiel 2014" required></div>
+          <div class="field"><label for="f-position">Position *</label>
+            <select id="f-position" name="Position" required>
+              <option value="">Auswählen</option><option>Feldspieler</option><option>Torwart</option>
+            </select>
+          </div>
+          <div class="field full"><label for="f-mehr">Erzähl uns mehr über dein Kind!</label><textarea id="f-mehr" name="Nachricht" rows="4" placeholder="Vorname, Name des Kindes? Aktueller Verein? An welchen Tagen passt es euch? Ab wieviel Uhr?"></textarea></div>
+          <div class="field full"><label class="check"><input type="checkbox" name="AGB" required> <span>Ich stimme den <a href="https://onecdn.io/media/agbtalentschmiedekasselupdated-1-67d3343a-173f-4f46-8596-cc121b752f1b.html" target="_blank" rel="noopener">Allgemeinen Geschäftsbedingungen</a> zu</span></label></div>
+          <div class="field full"><button class="btn" type="submit">Probetraining anfragen</button></div>
+        </form>
+        <img src="assets/img/schluss.jpg" alt="Trainer und Kinder feiern in der Halle">
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <div class="wrap row">
+      <div>
+        <h2>Bereit für das nächste Level?</h2>
+        <p>Erfolg ist kein Zufall. Talent ohne harte Arbeit ist nichts. Hole dir jetzt das Programm mit 60% Rabatt und starte mit einem Testmonat für 120 €.</p>
+      </div>
+      <a class="btn" href="#anmeldung">Jetzt Probetraining anfragen</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img class="crest" src="assets/img/crest.png" alt="Talentschmiede Kassel Logo">
+        <p>Individuelle Förderung eines jeden Spielers in der Indoor-Soccer-Halle in Kassel — eine wichtige und optimale Ergänzung zum Vereinstraining.</p>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <p>TALENTSCHMIEDE KASSEL E.V.<br>Industriestr. 11d, 34260 Kaufungen<br>(Gelände DEFA PRO24)</p>
+        <p style="margin-top:12px"><a href="mailto:info@talentschmiede-kassel.de">info@talentschmiede-kassel.de</a><br><a href="tel:+4915203461350">+49 152 03461350</a></p>
+      </div>
+      <div>
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="#ueber-uns">Über uns</a></li>
+          <li><a href="#programm">Dienstleistungen</a></li>
+          <li><a href="#team">Wer wir sind</a></li>
+          <li><a href="#gazi">Lerne Gazi kennen</a></li>
+          <li><a href="https://bubblesoccerkassel.de/">Bubble Soccer &amp; Geburtstag</a></li>
+          <li><a href="#anmeldung">Kontakt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 Talentschmiede Kassel E.V. Alle Rechte vorbehalten. &nbsp; <a href="https://onecdn.io/media/datenschutzerklaerungtalentschmiedekasselupdated-1-7bf972a1-c47d-4716-9e97-fcb488e4c44d.html" target="_blank" rel="noopener">Datenschutz &amp; Richtlinien</a> · <a href="https://onecdn.io/media/agbtalentschmiedekasselupdated-1-67d3343a-173f-4f46-8596-cc121b752f1b.html" target="_blank" rel="noopener">Allgemeine Geschäftsbedingungen</a> · <a href="https://www.talentschmiede-kassel.de/impressum" target="_blank" rel="noopener">Impressum</a> &nbsp; <a href="https://www.instagram.com/talentschmiede_kassel" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/search?q=talentschmiede%20kassel" target="_blank" rel="noopener">TikTok</a></span><span>Mo–Fr 15:00–19:00 Uhr Training · Wochenende Geburtstage &amp; Team-Events</span></div>
+  </div>
+</footer>
+
+
+
+<script>
+(function(){
+  var DATA = [{"img":"assets/img/rev-ts-01.jpg","alt":"Kinder feiern nach einem Tor in der Halle","name":"Ylyas","role":"Elternstimme","q":"Das Fußballtraining überzeugt durch eine tolle Mischung aus Spaß, Technik und Teamgeist. Die Trainer gestalten jede Einheit mit spürbarer Leidenschaft und motivieren die Kinder, ihr Bestes zu geben. Es ist schön zu sehen, mit wie viel Freude und Begeisterung mein Kind dabei ist. Die Anlage bietet dafür perfekte Bedingungen und sorgt für eine rundum positive und familiäre Trainingsatmosphäre."},{"img":"assets/img/rev-ts-02.jpg","alt":"Kinder sitzen lächelnd auf dem Kunstrasen","name":"Juri","role":"Elternstimme","q":"Ich kann die Talentschmiede sehr empfehlen! Sehr professionell und zuvorkommend, schönes Ambiente und modern eingerichtet, es fehlt an nichts."},{"img":"assets/img/rev-ts-03.jpg","alt":"Kindergruppe sitzt im Kreis auf dem Feld","name":"Fatma","role":"Elternstimme","q":"Ihr macht echt top Arbeit. Eure Leidenschaft und positive Art merkt man total! Ilhan ist mega happy und freut sich die ganze Woche aufs nächste Training und die neuen Übungen mit euch und der Gruppe! Auch die Location ist richtig schön geworden. Wir sind echt froh, dass wir uns für euch entschieden haben."},{"img":"assets/img/rev-ts-04.jpg","alt":"Kinder in weißen Shirts von hinten auf dem Feld","name":"Irina","role":"Elternstimme","q":"Das Training ist wirklich großartig! Die Übungen sind abwechslungsreich, spielerisch und perfekt auf die Kinder abgestimmt – Technik, Koordination und Teamgeist stehen super im Fokus. Besonders schätze ich die geduldige und positive Art, die Kinder zu motivieren und ihnen Freude am Fußball zu vermitteln. Mein Sohn übt zuhause die neuen Tricks und freut sich auf das nächste Training."},{"img":"assets/img/rev-ts-05.jpg","alt":"Kinder üben mit Tennisbällen in der Halle","name":"Thomas S.","role":"Elternstimme","q":"Ich bin absolut begeistert von der Talentschmiede Kassel! Das Team um Mentor Gazi Avakhti arbeitet unglaublich professionell, herzlich und engagiert. Man fühlt sich vom ersten Moment an gut aufgehoben. Besonders beeindruckt hat mich die persönliche Betreuung. Uneingeschränkte Empfehlung!"},{"img":"assets/img/rev-ts-06.jpg","alt":"Trainer begrüßt Kinder auf dem Feld","name":"Jessica","role":"Elternstimme","q":"Matteo hat mega Spaß in der Talentschmiede! Die Trainer sind motivierend, achten auf jedes Kind – top Betreuung in kleiner Runde. Super gelungenes Konzept!"},{"img":"assets/img/rev-ts-07.jpg","alt":"Kinder spielen ein Match in der Halle","name":"Janina","role":"Elternstimme","q":"Wir sind mit dem Training äußerst zufrieden. Gazi überzeugt durch fachliche Kompetenz, pädagogisches Geschick und eine motivierende Art, die meinen Sohn begeistert und fordert. Er geht individuell auf die Bedürfnisse jeden Spielers ein, erkennt Stärken und arbeitet gezielt. Die Atmosphäre ist freundlich, professionell und gleichzeitig familiär."},{"img":"assets/img/rev-ts-08.jpg","alt":"Weites Feld der Indoor-Soccer-Halle","name":"Ercan","role":"Elternstimme","q":"Mein Sohn hat 1. sehr viel Spaß und 2. haben wir schon innerhalb der kurzen Zeit Fortschritte erkennen können. Dank der Analyse seiner Schwächen und dem entsprechend darauf konzentriertem Training konnte er sich verbessern. Wir werden definitiv weiter trainieren."},{"img":"assets/img/rev-ts-09.jpg","alt":"Kinder beim Training vor dem Tor","name":"Lili","role":"Elternstimme","q":"Christoph ist jetzt seit zwei Wochen in der Talentschmiede dabei, und wir merken schon deutliche Fortschritte. Im Mannschaftstraining fällt auf, dass er den Ball kontrollierter annimmt, aktiver am Spiel teilnimmt und zunehmend Verantwortung auf dem Feld übernimmt. Man sieht, dass ihn das gezielte Athletik-, Taktik- und Passspieltraining in der Kleingruppe wirklich weiterbringt."},{"img":"assets/img/rev-ts-10.jpg","alt":"Trainer kniet bei einem Kind auf dem Feld","name":"Rene","role":"Elternstimme","q":"Die Talentschmiede ist wirklich etwas Besonderes! Hier stimmt einfach alles – engagierte Trainer sind mit Herz dabei, durchdachtes Training und eine richtig tolle Location."},{"img":"assets/img/rev-ts-11.jpg","alt":"Kind beim Sprungtraining mit dem Trainer","name":"Vanessa","role":"Elternstimme","q":"Die Talentschmiede ergänzt das Training im Verein ungemein. Jeder Spieler wird in kleinen Gruppen individuell gefördert und hat dadurch sehr viele Aktionen mit dem Ball."},{"img":"assets/img/rev-ts-12.jpg","alt":"Kind springt über Hürden auf dem Feld","name":"Konny","role":"Elternstimme","q":"Luca gefällt das Training sehr gut. Er war nach dem ersten Training schon geflasht. Bei so manchen Situationen bin sogar ich positiv überrascht, wie gut er das macht!"}];
+  var section = document.querySelector('.revsec');
+  var root = document.querySelector('[data-carousel]');
+  if(!root || !section) return;
+  var img = root.querySelector('.rev-photo img');
+  var quote = root.querySelector('blockquote');
+  var who = root.querySelector('.who');
+  var bars = document.querySelector('.rev-bars');
+  var prevBtn = document.querySelector('.rev-prev');
+  var nextBtn = document.querySelector('.rev-next');
+  var timer = null, paused = false, i = 0;
+  DATA.forEach(function(r){ var im = new Image(); im.src = r.img; });
+  DATA.forEach(function(r, n){
+    var b = document.createElement('button');
+    b.setAttribute('aria-label', 'Bewertung ' + (n+1) + ' von ' + DATA.length + ' anzeigen');
+    b.addEventListener('click', function(){ go(n); restart(); });
+    bars.appendChild(b);
+  });
+  function pad(n){ return String(n+1).padStart(2,'0'); }
+  function go(n){
+    i = (n + DATA.length) % DATA.length;
+    img.classList.add('fading');
+    setTimeout(function(){
+      img.src = DATA[i].img; img.alt = DATA[i].alt;
+      quote.textContent = DATA[i].q;
+      who.innerHTML = DATA[i].name + ' <span>' + DATA[i].role + '</span>';
+      bars.querySelectorAll('button').forEach(function(b, k){ b.classList.toggle('on', k === i); });
+      img.classList.remove('fading');
+    }, 180);
+  }
+  function stop(){ if(timer){ clearInterval(timer); timer = null; } }
+  function start(){ stop(); if(!paused && !matchMedia('(prefers-reduced-motion: reduce)').matches){ timer = setInterval(function(){ go(i+1); }, 6500); } }
+  function restart(){ start(); }
+  prevBtn.addEventListener('click', function(){ go(i-1); restart(); });
+  nextBtn.addEventListener('click', function(){ go(i+1); restart(); });
+  section.addEventListener('mouseenter', stop);
+  section.addEventListener('mouseleave', start);
+  section.addEventListener('focusin', stop);
+  section.addEventListener('focusout', start);
+  root.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight'){ go(i+1); restart(); }
+    if(e.key === 'ArrowLeft'){ go(i-1); restart(); }
+  });
+  var touchX = null;
+  root.addEventListener('touchstart', function(e){ touchX = e.touches[0].clientX; }, {passive:true});
+  root.addEventListener('touchend', function(e){
+    if(touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if(Math.abs(dx) > 45){ go(i + (dx < 0 ? 1 : -1)); restart(); }
+    touchX = null;
+  }, {passive:true});
+  bars.querySelectorAll('button').forEach(function(b, k){ b.classList.toggle('on', k === 0); });
+  start();
+})();
+</script>
+
+
+
+<script>
+document.querySelectorAll('[data-video]').forEach(function(box){
+  box.querySelector('.video-play').addEventListener('click', function(){
+    box.innerHTML = '<iframe src="https://www.youtube.com/embed/L7HsKwl6YQ4?autoplay=1&rel=0" title="Talentschmiede Kassel Training" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  });
+});
+</script>
+</body>
+</html>
